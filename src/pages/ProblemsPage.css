@@ -1,0 +1,27 @@
+table {
+    width: 80%;
+    border-collapse: collapse; /* Optional: for a cleaner look without double borders */
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd; /* Optional: for visible cell borders */
+    text-align: left;
+}
+
+/* Style for odd rows */
+tr:nth-child(odd) {
+    background-color: #f2f2f2; /* Light grey */
+}
+
+/* Style for even rows */
+tr:nth-child(even) {
+    background-color: #ffffff; /* White */
+}
+
+.problems-div{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}

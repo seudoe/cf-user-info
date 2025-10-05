@@ -1,0 +1,54 @@
+.input-div{
+  background-color: beige;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  padding: 5px 0;
+  gap: 10px;
+}
+#handle-input{
+    /* flex: 2; */
+    background-color: aliceblue;
+}
+
+.error-show{
+    text-align: center;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    /* background-color: rgb(117, 87, 47); */
+    /* width: 100%;  */
+    /* max-width: 800px; /* Optional: limit max width */
+    margin: 0 auto;   /* Optional: center horizontally */
+    gap: 20px;
+    width: 70%;
+}
+
+.stats-div{
+    flex: 8;
+    /* background-color: aqua; */
+}
+.img-div {
+    /* background-color: lightblue; */
+    flex: 3;
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: center; */
+}
+
+.stats-div span{
+    font-weight: 700;
+}
+
+.user-img {
+    max-width: 100px; /* Optional: control image size */
+    width: 100%;
+    height: auto;
+}
+.main{
+    /* background-color: brown; */
+    display: flex;
+    justify-content: center;
+}
